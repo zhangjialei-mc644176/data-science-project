@@ -1,0 +1,99 @@
+Running code cell 1...
+Environment ready: 3.12.14 pandas 2.2.3 numpy 2.3.5
+Running code cell 2...
+Regions: 51
+Running code cell 3...
+Annual unemployment panel: (1275, 3) | states: 51 | years: 2000 - 2024
+Running code cell 4...
+PCE long panel: (1326, 3) | states: 51 | years: 1999 - 2024
+Running code cell 5...
+MASTER PANEL: (1275, 7) (51 states × 25 years = 1275)
+Columns: ['State', 'Year', 'Unemp_Rate', 'PCE_Millions', 'PCE_Growth', 'Period', 'Unemp_Change']
+  State  Year  Unemp_Rate  PCE_Millions  PCE_Growth Period  Unemp_Change
+Alabama  2000         4.7       89748.7    5.594000 Normal           NaN
+Alabama  2001         5.1       93232.7    3.808498 Normal           0.4
+Alabama  2002         5.9       97220.1    4.187896 Normal           0.8
+Running code cell 6...
+Running code cell 7...
+Running code cell 8...
+Running code cell 9...
+Running code cell 10...
+Pearson r = -0.4543 | Spearman rho = -0.4635 | OLS slope = -0.6403 | R^2 = 0.2063
+Running code cell 11...
+Running code cell 12...
+Negative states: 51/51 | median r = -0.5403
+Running code cell 13...
+ Year  Cross_State_Corr
+ 2000         -0.189561
+ 2001         -0.344110
+ 2002         -0.027814
+ 2003         -0.459076
+ 2004         -0.305483
+ 2005         -0.375580
+ 2006         -0.476493
+ 2007         -0.423000
+ 2008         -0.505535
+ 2009         -0.544509
+ 2010         -0.356631
+ 2011         -0.458335
+ 2012         -0.398588
+ 2013         -0.150421
+ 2014         -0.090265
+ 2015          0.159846
+ 2016         -0.063173
+ 2017         -0.135503
+ 2018         -0.057106
+ 2019         -0.251164
+ 2020         -0.442511
+ 2021         -0.002526
+ 2022         -0.048474
+ 2023          0.119593
+ 2024          0.122953
+Running code cell 14...
+Complete annualised monthly rows: 1275
+      min  max
+year          
+2022   12   12
+2023   12   12
+2024   12   12
+2025   11   11
+2026    8    8
+Running code cell 15...
+Annual descriptive correlation: 0.342
+Running code cell 16...
+=== POINT ESTIMATES (n = 1275) ===
+Covariance        : -2.6075
+Pearson r         : -0.4543
+OLS slope         : -0.6403 pp per pp
+R^2               : 0.2063
+=== BOOTSTRAP 95% CI (B = 2000, seed 42) ===
+Pearson r         : [-0.4976, -0.4103]
+OLS slope         : [-0.7130, -0.5706]
+Running code cell 17...
+H0(1) Pearson r = 0            : observed r = -0.4543, permutation p = 0.0002 (5000 perms)
+H0(2) equal slopes       : crisis -1.6325 vs normal -0.3601, diff = -1.2724, p = 0.0003 (3000 perms)
+Exploratory IID permutations: state-year dependence and year-defined crisis labels limit validity.
+Running code cell 18...
+            Period    n  Pearson r  OLS slope
+            Normal 1071    -0.3795    -0.3601
+  2008-2009 Crisis  102    -0.7948    -0.8815
+2020-2021 Pandemic  102    -0.6638    -2.2598
+Within-state correlations: 51/51 negative, median = -0.5403, range [-0.6602, -0.2755]
+Running code cell 19...
+Pooled slope = -0.6403; two-way clustered SE = 0.1824
+Approximate 95% t interval (df=24): [-1.016629652781597, -0.2638771618579033]
+Exported metrics, OLS summary, period estimates and grouped correlations.
+Running code cell 20...
+[PASS] panel rows: 1275.0000 (expected 1275.0000)
+[PASS] Pearson r: -0.4543 (expected -0.4543)
+[PASS] Spearman rho: -0.4635 (expected -0.4635)
+[PASS] OLS slope: -0.6403 (expected -0.6403)
+[PASS] R-squared: 0.2063 (expected 0.2063)
+[PASS] bootstrap r CI low: -0.4976 (expected -0.4976)
+[PASS] bootstrap r CI high: -0.4103 (expected -0.4103)
+[PASS] bootstrap slope CI low: -0.7130 (expected -0.7130)
+[PASS] bootstrap slope CI high: -0.5706 (expected -0.5706)
+[PASS] negative-state share: 1.0000 (expected 1.0000)
+[PASS] both permutation p-values < 0.001
+ALL CHECKS PASSED — the original headline estimates are reproduced from the raw data.
+Completed 20 code cells; notebook outputs saved.

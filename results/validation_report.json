@@ -1,0 +1,25 @@
+{
+  "status": "pass_for_local_content",
+  "course_requirement_7_public_github_url": "https://github.com/YangYi-ming/cisc7204-Class_C-Team_04",
+  "class_team": "C/04 reconstructed from supplied screenshots and notebook; team confirmation required",
+  "python": "3.12.14",
+  "execution_method": "Plain Python cells executed in-process, with real stdout and plotted outputs stored",
+  "jupyterlab_interactive_server_tested": false,
+  "executed_code_cells": 20,
+  "pngs_validated": 11,
+  "five_question_markdown_sections": 10,
+  "main_panel_rows": 1275,
+  "complete_monthly_panel_rows": 1275,
+  "national_context_rows": 25,
+  "raw_inputs_byte_identical_to_upload_sha256": {
+    "DRCCLACBS.csv": "b62ee3594078806f0164e1a51339c0c7a834b920719f647abb0eee300156e55a",
+    "SeriesReport-20261019050857_3cedaf.xlsx": "c4c5fcfd578cd22ece51b3b178daf620e6a7b1c88854fb02a784c5e5f37fc941",
+    "Table.csv": "eecf254e177684363ba616b37f6a0d4bded6edfd7c668d5937fd90f3c3f842bf",
+    "\u5dde\u7ea7\u5e74\u5ea6\u5931\u4e1a\u7387.xlsx": "490f9d91ff0e99cb2fa3f0f9e7d0ad4942ae1372cc96408efb06afd209ef8c52"
+  },
+  "html_embedded_figures": 11,
+  "zip_expected_layout": "one top-level project directory",
+  "github_repository_visibility": "public",
+  "github_repository_files_at_check": "empty",
+  "github_repository_checked_on": "2026-11-29"
+}

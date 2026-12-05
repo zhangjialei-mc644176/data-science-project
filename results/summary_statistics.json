@@ -1,0 +1,37 @@
+{
+  "n": 1275,
+  "states": 51,
+  "years": 25,
+  "pearson_r": -0.45425475173121205,
+  "spearman_rho": -0.46352180630332906,
+  "covariance": -2.6075390413051034,
+  "ols_intercept": 7.916125452149954,
+  "ols_slope": -0.6402534073197501,
+  "r_squared": 0.20634737947038495,
+  "iid_bootstrap_r_ci": [
+    -0.49761468667217323,
+    -0.4102884335750395
+  ],
+  "iid_bootstrap_slope_ci": [
+    -0.7129614124086929,
+    -0.5706119228023144
+  ],
+  "exploratory_iid_permutation_p_r": 0.0001999600079984003,
+  "exploratory_iid_permutation_p_slope_difference": 0.0003332222592469177,
+  "crisis_slope": -1.6325023006065487,
+  "normal_slope": -0.36012502939157337,
+  "slope_difference": -1.2723772712149752,
+  "negative_within_state_correlations": 51,
+  "median_within_state_r": -0.5403287866495102,
+  "two_way_cluster_slope_se": 0.1823617945471881,
+  "two_way_cluster_slope_ci_95_t": [
+    -1.016629652781597,
+    -0.2638771618579033
+  ],
+  "cluster_t_degrees_of_freedom": 24,
+  "seed": 42,
+  "bootstrap_iterations": 2000,
+  "permutation_iterations_r": 5000,
+  "permutation_iterations_slope_difference": 3000,
+  "inference_caveat": "IID resampling/permutations are exploratory for this dependent panel; clustered sensitivity is approximate."
+}

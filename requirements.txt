@@ -1,3 +1,15 @@
-numpy>=1.24
-matplotlib>=3.7
-pandas>=2.0
+# Analysis and file readers (Python 3.12 tested)
+numpy>=2.0,<3
+pandas>=2.2,<3
+matplotlib>=3.9,<4
+seaborn>=0.13.2,<0.14
+scipy>=1.14,<2
+statsmodels>=0.14,<0.16
+openpyxl>=3.1,<4
+# Notebook validation, output storage, and HTML export
+nbformat>=5.10,<6
+nbconvert>=7.16,<8
+ipython>=8,<10
+# Interactive notebook UI (not required by reproduce.py)
+ipykernel>=6,<8
+jupyterlab>=4,<5
